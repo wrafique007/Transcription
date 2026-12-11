@@ -83,8 +83,6 @@ pytest -q
 
 ---
 
-## Answers to the questions
-
 ### 1. A service/script that accepts an audio file (WAV or MP3)
 
 There are two entry points over the same `TranscriptionPipeline`:
