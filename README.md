@@ -221,7 +221,7 @@ an HTTP connection open for minutes.
 | Sync + async APIs | Simple UX for short clips; robust for long ones | Two code paths to maintain |
 | Confidence flags rather than silent output | Downstream can route doubtful spans to review | Thresholds are heuristics and should be tuned on real data |
 
-## Part 2: system design decisions (summary)
+## System design decisions (summary)
 
 Full reasoning is in [`SYSTEM_DESIGN.md`](SYSTEM_DESIGN.md). The main principle is to
 **separate accepting work from doing it**: a lightweight API takes requests, a queue
